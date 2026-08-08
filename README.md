@@ -1,9 +1,5 @@
 # Efficient Sparse Model Ensemble via Lightweight Input-Aware Gating
 
-> Minseo Kim, CSE, POSTECH (20220834)  
-> Advisor: Prof. Suha Kwak  
-> POSTECH CSE 과제연구 2025 Spring
-
 ## Overview
 
 A single SOTA model does not always perform best for every input. This work proposes a **two-stage gating-based sparse ensemble** framework that dynamically selects a small subset of expert models per input using lightweight features, achieving both efficiency and strong generalization.
